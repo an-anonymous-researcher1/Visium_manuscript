@@ -1,0 +1,7 @@
+.DS*
+**/*.pdf
+**/*.tiff
+**/*.csv
+**/*.png
+**/*.Rhistory
+flowchart.md
